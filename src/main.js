@@ -1,0 +1,14 @@
+'use strict';
+buildLandmarks();
+decorateIsland();
+rememberHome();
+makeCaptain();
+makeDens();
+arrangeDens();
+setTrailSpots();
+finishWorld();
+addScenery();
+paintChart();
+blade.visible = false;
+switchMode('title');
+requestAnimationFrame(loop);
